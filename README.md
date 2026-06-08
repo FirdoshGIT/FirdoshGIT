@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Yo Firdosh here
+
 <!--
 **FirdoshGIT/FirdoshGIT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
